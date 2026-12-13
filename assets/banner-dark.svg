@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t">
-<title id="t">Bala Kumar. Senior Software Engineer. I build distributed systems and AI agents, and ship apps of my own.</title>
+<title id="t">Bala Kumar. Senior Software Engineer. I build platforms, AI agents, and the apps I wish existed.</title>
 <style>
 .a{opacity:0.82}
 @media (prefers-reduced-motion: no-preference){
@@ -30,9 +30,9 @@
 <rect x="0.5" y="0.5" width="1279" height="299" rx="17.5" fill="none" stroke="#262f37"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Noto Sans', 'Liberation Sans', sans-serif">
 <rect x="84" y="70" width="24" height="5" rx="2.5" fill="#f0b43c"/>
-<text x="122" y="78.5" font-size="17" font-weight="600" letter-spacing="2.6" fill="#6fcfc8">SENIOR SOFTWARE ENGINEER</text>
+<text x="122" y="78.5" font-size="17" font-weight="600" letter-spacing="2.6" fill="#6fcfc8">STAFF SOFTWARE ENGINEER</text>
 <text x="81" y="149" font-size="70" font-weight="700" letter-spacing="-1.4" fill="#e8edf0">Bala Kumar</text>
-<text x="84" y="199" font-size="27" fill="#b9c3cb">I build distributed systems and AI agents,</text>
-<text x="84" y="236" font-size="27" fill="#b9c3cb">and ship apps of my own.</text>
+<text x="84" y="199" font-size="27" fill="#b9c3cb">I build platforms, AI agents,</text>
+<text x="84" y="236" font-size="27" fill="#b9c3cb">and the apps I wish existed.</text>
 </g>
 </svg>

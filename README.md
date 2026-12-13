@@ -1,16 +1,16 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Bala Kumar, Senior Software Engineer. I build distributed systems and AI agents, and ship apps of my own.">
+  <img src="assets/banner-light.svg" width="100%" alt="Bala Kumar, Staff Software Engineer. I build platforms, AI agents, and the apps I wish existed.">
 </picture>
 </p>
 
-I'm Bala, a Senior Software Engineer at Intuit. At work I build distributed systems and production AI agents. On my own I ship the apps and tools I want to exist, end to end, from the code to the store listing.
+I'm Bala, a staff software engineer and the founder of CoolSolve. I build platforms and production AI agents, and I ship the apps and tools I wish existed, end to end, from the code to the store listing.
 
 ### What I build
 
-- **Distributed systems.** Java and Spring Boot services, GraphQL, Kafka and Kubernetes.
-- **AI agents.** LangGraph agents in production, and MCP servers that give coding agents a browser and the web.
+- **Platforms.** Java and Spring Boot services, GraphQL, Kafka and Kubernetes, built to run at scale.
+- **AI agents.** LangGraph agents in production, plus tools that let coding agents use a browser and the web.
 - **Native apps.** SwiftUI for Mac and iPhone, Jetpack Compose for Android.
 - **Developer tools.** Browser extensions, JetBrains and VS Code plugins, and CLIs for agent workflows.
 
@@ -44,9 +44,8 @@ I'm Bala, a Senior Software Engineer at Intuit. At work I build distributed syst
 - [**FoxPilot**](https://github.com/balakumardev/foxpilot): an MCP server and a Firefox or Chrome extension that let AI assistants drive your browser.
 - [**mcpkit**](https://github.com/balakumardev/mcpx): turns any MCP server into CLI commands and agent skills that load only when needed.
 - [**claude-delegate**](https://github.com/balakumardev/claude-delegate): a Claude Code mod that hands work to another agent CLI and shows each job in a live pane.
-- [**Perplexity Subscription MCP**](https://github.com/balakumardev/perplexity-web-wrapper): lets coding agents use your Perplexity subscription instead of the paid API.
 - [**Ward**](https://github.com/balakumardev/ward): a native Mac app that organizes Claude Code and Codex CLI config and scans your MCP servers.
-- [**Google AI Overview Scraper**](https://github.com/balakumardev/google-ai-scraper): returns Google AI Overviews as Markdown with citations, over MCP or HTTP.
+- [**AI Agent Design Patterns**](https://github.com/balakumardev/ai-agent-design-patterns): eight LangGraph agent patterns with runnable examples and tests.
 
 ### Elsewhere
 
